@@ -25,3 +25,9 @@
 
 ***
 Note: The above information should be inserted in the body of the request. In postman, it should be entered in form of raw JSON or form-data. And this could be a POST,GET,UPDATE or DELETE request.
+
+* Verify token for the travel admin
+  To verify the token for the travel admin you must first sign in the travel admin then use his token to create, update or delete an 
+  accommodation otherwise you can use the requester's or travel admin's token for querying all the available accommodations.
+*  Add the permission name 
+   The travel admin needs to add the permission name before he/she creates, updates or deletes an accommodation
