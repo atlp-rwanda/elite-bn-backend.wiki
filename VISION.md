@@ -1,1 +1,0 @@
-Making accomodation easy and convinient to different Users
