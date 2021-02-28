@@ -71,3 +71,9 @@ APISECRET=
 APIKEY= 
 
 JWT_SECRET_KEY= 
+
+
+
+## App Routes Documentation
+
+http://localhost:5000/api-docs/
